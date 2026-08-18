@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+
+# 扫描报告
+attack_report_*.md
+*_report.md
+
+# IDE / 系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# AI 工具环境
+.omc/
+.claude/
+.claude.json
+
+# 密钥文件（重要！勿上传）
+.env
+*.env
+secrets.*
+*.key
